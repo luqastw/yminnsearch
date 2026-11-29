@@ -1,7 +1,7 @@
 {
  "itens": {
   "gpu-faixa": {
-   "atualizado": "2026-11-28T22:01-03:00",
+   "atualizado": "2026-11-28T23:03-03:00",
    "lista": [
     {
      "url": "https://www.kabum.com.br/produto/907814/placa-de-video-asrock-rx-7600-challenger-pro-oc-amd-radeon-8gb-gddr6-triple-fan-90-ga62zz-00uanf",
@@ -136,7 +136,7 @@
    ]
   },
   "gabinete": {
-   "atualizado": "2026-11-28T22:01-03:00",
+   "atualizado": "2026-11-28T23:03-03:00",
    "lista": [
     {
      "url": "https://www.kabum.com.br/produto/993857/gabinete-gamer-esgaming-zero-max-mid-tower-m-atx-frontal-e-lateral-em-vidro-temperado-sem-fans-preto-zero-max-bk",
@@ -505,7 +505,7 @@
    ]
   },
   "cooler": {
-   "atualizado": "2026-11-28T22:01-03:00",
+   "atualizado": "2026-11-28T23:03-03:00",
    "lista": [
     {
      "url": "https://www.kabum.com.br/produto/532493/air-cooler-cooler-master-hyper-212-spectrum-v3-argb-intel-e-amd-120mm-preto-rr-s4na-17pa-r1",
@@ -822,20 +822,20 @@
    ]
   },
   "fans": {
-   "atualizado": "2026-11-28T22:01-03:00",
+   "atualizado": "2026-11-28T23:03-03:00",
    "lista": [
     {
      "url": "https://www.kabum.com.br/produto/688134/kit-com-3-ventoinhas-corsair-rs120-argb-120mm-pwm-preto-co-9050181-ww",
      "loja": "KaBuM!",
      "titulo": "Kit com 3 Ventoinhas Corsair RS120 ARGB, 120mm, PWM, Preto - CO-9050181-WW",
-     "pix": 169.99,
+     "pix": 202.99,
      "referencia": 202.99,
-     "oferta": "BLACK DAS BLACKS KABUM!",
+     "oferta": null,
      "avaliacoes": 52,
      "nota": 4.7,
      "imagem": "https://images.kabum.com.br/produtos/fotos/688134/kit-com-3-ventoinhas-corsair-rs120-argb-120mm-pwm-preto-co-9050181-ww_1738258637_original.jpg",
      "posicao": 1,
-     "desconto": 0.1626
+     "desconto": 0
     },
     {
      "url": "https://www.kabum.com.br/produto/114646/kit-com-3-ventoinhas-rise-mode-frost-120mm-rgb-branco-rm-cf-02-rgb",
@@ -1269,7 +1269,7 @@
    ]
   },
   "fonte": {
-   "atualizado": "2026-11-28T22:01-03:00",
+   "atualizado": "2026-11-28T23:03-03:00",
    "lista": [
     {
      "url": "https://www.kabum.com.br/produto/907600/fonte-gigabyte-p650g-pg5-650w-80-plus-gold-pfc-ativo-preto-28200-p65g5-1cbrr",
@@ -1298,6 +1298,19 @@
      "desconto": 0.2143
     },
     {
+     "url": "https://www.kabum.com.br/produto/902913/fonte-husky-sledger-550w-80-plus-white-pfc-ativo-bivolt-hfn550pt",
+     "loja": "KaBuM!",
+     "titulo": "Fonte Husky Sledger 550W, 80 Plus White, PFC ativo, Bivolt - HFN550PT",
+     "pix": 229.99,
+     "referencia": 229.99,
+     "oferta": null,
+     "avaliacoes": 111,
+     "nota": 4.9,
+     "imagem": "https://images.kabum.com.br/produtos/fotos/902913/fonte-husky-sledger-550w-80-plus-white-pfc-ativo-bivolt-hfn550pt_1766491966_original.jpg",
+     "posicao": 3,
+     "desconto": 0
+    },
+    {
      "url": "https://www.kabum.com.br/produto/994076/fonte-gamer-redragon-charge-650w-atx-80-plus-bronze-preto-frc-650",
      "loja": "KaBuM!",
      "titulo": "Fonte Gamer Redragon Charge, 650W, ATX, 80 Plus Bronze, Preto - FRC-650",
@@ -1307,7 +1320,7 @@
      "avaliacoes": 6,
      "nota": 5.0,
      "imagem": "https://images.kabum.com.br/produtos/fotos/994076/fonte-gamer-redragon-charge-650w-atx-80-plus-bronze-preto-frc-650_1768228804_original.jpg",
-     "posicao": 3,
+     "posicao": 4,
      "desconto": 0.1667
     },
     {
@@ -1320,7 +1333,7 @@
      "avaliacoes": 1,
      "nota": 5.0,
      "imagem": "https://images.kabum.com.br/produtos/fotos/1002526/fonte-gamer-kalkan-650w-80-plus-bronze-pfc-ativo-preto-mp-0750w-b_1771592858_original.jpg",
-     "posicao": 4,
+     "posicao": 5,
      "desconto": 0.2333
     },
     {
@@ -1333,7 +1346,7 @@
      "avaliacoes": 1,
      "nota": 5.0,
      "imagem": "https://images.kabum.com.br/produtos/fotos/993318/fonte-montech-beta-2-650w-preto-beta2650w_1775137589_original.jpg",
-     "posicao": 5,
+     "posicao": 6,
      "desconto": 0.2
     },
     {
@@ -1456,7 +1469,7 @@
    ]
   },
   "memoria-ddr4": {
-   "atualizado": "2026-11-28T22:01-03:00",
+   "atualizado": "2026-11-28T23:03-03:00",
    "lista": [
     {
      "url": "https://www.kabum.com.br/produto/382752/memoria-ram-corsair-vengeance-rgb-pro-sl-16gb-2x8gb-3200mhz-ddr4-cl16-preto-cmh16gx4m2e3200c16",
